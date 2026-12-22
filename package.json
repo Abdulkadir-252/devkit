@@ -1,0 +1,23 @@
+{
+  "name": "devkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Privacy-first developer and DevOps tools that run entirely in the browser.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-reporter=spec \"src/**/*.test.ts\""
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5"
+  }
+}
