@@ -7,7 +7,7 @@
   --accent: #0f766e;
   --accent-soft: #e2f3f1;
   --code-bg: #f1f4f2;
-  --ok: #157f3b;
+  --ok: #0f6b30;
   --ok-bg: #e5f5ea;
   --warn: #8a5a00;
   --warn-bg: #fff4d6;
@@ -67,7 +67,7 @@ nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent
 
 main { padding: 28px 32px 48px; min-width: 0; outline: none; }
 h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -0.02em; }
-h3 { margin: 18px 0 8px; font-size: 15px; }
+h2.sub { margin: 18px 0 8px; font-size: 15px; }
 .lead { margin: 0 0 22px; color: var(--muted); max-width: 70ch; }
 
 .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; flex: 1; min-width: 200px; }
@@ -93,6 +93,14 @@ button { font: inherit; cursor: pointer; }
 .chips { display: flex; gap: 8px; flex-wrap: wrap; margin: -4px 0 18px; }
 .chip { font: 13px var(--mono); border: 1px solid var(--line); background: var(--panel); color: var(--text); border-radius: 999px; padding: 4px 12px; }
 .chip:hover { border-color: var(--accent); }
+
+.checks { border: 0; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; }
+.checks legend { font-weight: 600; padding: 0; margin-bottom: 6px; }
+.checks label { display: inline-flex; gap: 6px; align-items: center; min-height: 28px; }
+input[type="range"] { width: 100%; max-width: 420px; accent-color: var(--accent); }
+output.muted { display: block; margin: -8px 0 16px; }
+mark { background: var(--warn-bg); color: var(--text); border-bottom: 2px solid var(--warn); border-radius: 2px; }
+pre.code.large { font-size: 20px; }
 
 .output { margin-top: 8px; }
 .bar { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
@@ -150,3 +158,6 @@ table.kv td { font-family: var(--mono); font-size: 13.5px; word-break: break-all
   .grid2 { grid-template-columns: 1fr; }
   .check { padding-top: 0; }
 }
+
+/* Focus moves here after choosing a tool, for screen readers. It is not a control, so no ring. */
+main:focus { outline: none; }
